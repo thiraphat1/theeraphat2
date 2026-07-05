@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title> เพื่อนของฉัน</title>
+<link rel="icon" type="image/png" href="453178253_471506465671661_2781666950760530985_n.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+header {
+  background-color:HotPink  ;
+  padding: 30px;
+  text-align: center;
+  font-size: 35px;
+  color: white;
+}
+
+
+section {
+  display: flex;
+}
+
+
+nav {
+  flex: 1;
+  background: 		PaleVioletRed ;
+  padding: 20px;
+}
+
+nav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+nav li {
+  margin-bottom: 10px;
+}
+
+nav a {
+  color:Indigo   ;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+
+article {
+  flex: 3;
+  background-color: Pink  ;
+  padding: 20px;
+}
+
+
+footer {
+  background-color: MediumVioletRed;
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+
+
+@media (max-width:600px) {
+  section {
+    flex-direction: column;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h2>
+<span style='font-size:60px;'>&#128144;</span>
+  เพื่อนของฉัน 
+<span style='font-size:60px;'>&#128144;</span>  
+  </h2>
+</header>
+
+<section>
+
+<nav>
+  <ul>
+    <li><a href="#" onclick="Myfriend(); return false;">สุธิดา เขจรสัตย์</a></li>
+    <li><a href="#" onclick="Myfriend1(); return false;">จันทราทิพย์  ไสวอภิชาติ</a></li>
+    <li><a href="#" onclick="Myfriend2(); return false;">วรัญญา  ไชยฤกษ์</a></li>
+  </ul>
+</nav>
+
+<article>
+    <h1 id="title">พลอย1<span style='font-size:50px;'>&#127815;</span></h1>
+
+   <img id="friendImage"
+         src="3c9aae53-c50e-4139-939c-615ffebd3fd3.jpg"
+         alt="Friend"
+         width="250"
+         height="450">
+
+
+
+ <aside>
+            
+       <h3 id="text1">
+        สุธิดา เขจรสัตย์&#127816&#127816&#127816
+    </h3>
+
+
+    </aside>
+</article>
+
+</section>
+
+<footer>
+<h3 style="font-size:30px">
+    &#127826;
+   &#127827;
+    &#127826;</h3>
+</footer>
+
+<script>
+
+function Myfriend() {
+
+document.getElementById("title").innerHTML = "พลอย1<span style='font-size:50px;'>&#127815;</span>";
+
+document.getElementById("friendImage").src =
+"3c9aae53-c50e-4139-939c-615ffebd3fd3.jpg";
+
+document.getElementById("friendImage").width = 250;
+document.getElementById("friendImage").height = 450;
+
+document.getElementById("text1").innerHTML =
+"สุธิดา เขจรสัตย์&#127816&#127816&#127816";
+
+
+
+}
+    
+function Myfriend1() {
+
+document.getElementById("title").innerHTML = "การ์ตูน<span style='font-size:50px;'>&#127822;</span>";
+
+document.getElementById("friendImage").width = 250;
+document.getElementById("friendImage").height = 400;
+
+document.getElementById("friendImage").src =
+"c6540c4a-0e0b-4457-8c5e-e845b7b876db.jpg";
+
+document.getElementById("text1").innerHTML =
+"จันทราทิพย์  ไสวอภิชาติ&#127821&#127821&#127821";
+
+
+}
+
+function Myfriend2() {
+
+document.getElementById("title").innerHTML = "พลอย2<span style='font-size:50px;'>&#129361;</span>";
+
+document.getElementById("friendImage").src =
+"4ad633ec-4f97-47bb-ac47-aac86eebdf55.jpg";
+
+document.getElementById("friendImage").width = 250;
+document.getElementById("friendImage").height = 400;
+
+document.getElementById("text1").innerHTML =
+"วรัญญา  ไชยฤกษ์&#129372&#129372&#129372";
+
+}
+</script>
+
+</body>
+</html>
